@@ -1,0 +1,27 @@
+.vehiculos-lista {
+  display: grid;
+  gap: 1rem;
+}
+
+.vehiculo-tarjeta {
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  padding: 1rem;
+}
+
+.vehiculo-tarjeta h3 {
+  margin-top: 0;
+}
+
+.vehiculo-tarjeta p {
+  margin: 0.4rem 0;
+}
+
+.vehiculo-tarjeta.impuesto-alto {
+  border: 2px solid orange;
+}
+
+.advertencia {
+  color: #8a4b00;
+  font-weight: bold;
+}

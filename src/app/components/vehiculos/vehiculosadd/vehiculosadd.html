@@ -1,0 +1,22 @@
+<section class="form-card">
+  <h2>Añadir Vehiculo</h2>
+  <label>Placa
+    <input type="text" [value]="placa()" (input)="placa.set(placaInput.value)" #placaInput autocomplete="off">
+  </label>
+  <label>Propietario
+    <input type="text" [value]="propietario()" (input)="propietario.set(propietarioInput.value)" #propietarioInput >
+  </label>
+  <label>Marca
+    <input type="text" [value]="marca()" (input)="marca.set(marcaInput.value)" #marcaInput >
+  </label>
+  <label>Fabricacion
+    <input type="number" [value]="fabricacion()" (input)="fabricacion.set(+fabricacionInput.value)" #fabricacionInput >
+  </label>
+  <label>Valor Comercial
+    <input type="number" [value]="valor()" (input)="valor.set(+valorInput.value)" #valorInput>
+  </label>
+  <button type="button" (click)="crear()" [disabled]="guardando()">
+    {{ guardando() ? 'Guardando…' : 'Agregar vehiculo' }}
+  </button>
+  @if (mensaje()) { <p role="status">{{ mensaje() }}</p> }
+</section>
